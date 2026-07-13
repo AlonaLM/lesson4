@@ -56,12 +56,10 @@ money_frd1 = 120
 money_frd2 = 70
 money_frd3 = 150
 
-avrg_money = (money_frd1 + money_frd2 + money_frd3) / 3
+avrg_money = (money_frd1 + money_frd2 + money_frd3) / 3 # 113.333333333
+avrg_money = round(avrg_money,1) # 113.3
 
 print( "Cредняя сумму денег:", avrg_money ,"$" )
-print( round ( avrg_money, 1 ) )
-print( "avrg_money", round ( avrg_money, 1 ) )
-print( "Cредняя сумма денег", round ( avrg_money, 1 ) )
 
 
 
